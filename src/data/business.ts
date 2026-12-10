@@ -1,0 +1,19 @@
+export const business = {
+  name: "Hello Travel India",
+  phones: ["+91 7006036459", "+91 9906755156"],
+  email: "hellotravelsindia@gmail.com",
+  address: "Nowgam, Near Railway Station, Srinagar, Jammu & Kashmir 190015",
+  destinations: [
+    "Dal Lake (Srinagar)",
+    "Gulmarg",
+    "Pahalgam",
+    "Sonmarg",
+    "Doodhpathri",
+    "Gurez Valley",
+  ],
+  siteUrl: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://hellotravelindia.com").replace(/\/$/, ""),
+} as const;
+
+export const primaryPhoneDigits = business.phones[0].replace(/\D/g, "");
+export const primaryPhoneHref = `tel:${primaryPhoneDigits}`;
+export const whatsappHref = `https://wa.me/${primaryPhoneDigits}`;
