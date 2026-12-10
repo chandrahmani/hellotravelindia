@@ -9,9 +9,9 @@ import { business } from "@/data/business";
 import { BrandLogo } from "@/components/brand-logo";
 
 const links = [
-  { href: "#packages", label: "Tour packages" },
-  { href: "#fleet", label: "Private cabs" },
-  { href: "#contact", label: "Contact" },
+  { href: "/packages", label: "Tour packages" },
+  { href: "/fleet", label: "Private cabs" },
+  { href: "/contact", label: "Contact" },
 ];
 
 export function Navbar() {
