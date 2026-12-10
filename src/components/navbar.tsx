@@ -18,7 +18,7 @@ export function Navbar() {
   return (
     <header className="fixed inset-x-0 top-0 z-40 px-3 pt-3 sm:px-6 sm:pt-5">
       <nav aria-label="Main navigation" className="mx-auto flex max-w-7xl items-center justify-between rounded-2xl border border-white/70 bg-white/80 px-3 py-3 shadow-sm backdrop-blur-xl sm:px-6">
-        <Link href="#home" aria-label={`${business.name} home`} className="flex items-center gap-2.5 rounded-lg text-pine focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-700">
+        <Link href="/" aria-label={`${business.name} home`} className="flex items-center gap-2.5 rounded-lg text-pine focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-700">
           <BrandLogo priority />
         </Link>
         <div className="hidden items-center gap-8 md:flex">

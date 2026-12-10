@@ -3,6 +3,7 @@ export const business = {
   logo: "/brand/hello-travel-india.png",
   phones: ["+91 7006036459", "+91 9906755156"],
   email: "hellotravelsindia@gmail.com",
+  googleBusinessUrl: "https://share.google/mg3q4YykoseulZx5O",
   address: "Nowgam, Near Railway Station, Srinagar, Jammu & Kashmir 190015",
   destinations: [
     "Dal Lake (Srinagar)",

@@ -36,7 +36,7 @@ export function PackageGrid() {
               <div className="mt-3 flex flex-wrap gap-3 text-xs font-semibold text-slate-500"><span className="inline-flex items-center gap-1.5"><Clock3 className="size-3.5 text-pine" />{item.duration}</span><span className="inline-flex items-center gap-1.5"><MapPinned className="size-3.5 text-pine" />Private journey</span></div>
               <p className="mt-4 text-sm leading-6 text-slate-600">{item.summary}</p>
               <ul className="mt-4 grid gap-2 text-sm text-slate-700">{item.highlights.map((highlight) => <li key={highlight} className="flex items-center gap-2"><Check className="size-4 text-amber-700" />{highlight}</li>)}</ul>
-              <div className="mt-5 flex flex-wrap gap-2"><TripPlannerDialog preset={item.title} trigger={<Button size="sm">Get custom quote <ArrowUpRight className="size-4" /></Button>} /><a href="#contact" className="inline-flex min-h-10 items-center rounded-full border border-slate-200 px-4 text-sm font-semibold text-pine hover:bg-slate-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-700">View itinerary</a></div>
+              <div className="mt-5 flex flex-wrap gap-2"><TripPlannerDialog preset={item.title} trigger={<Button size="sm">Get custom quote <ArrowUpRight className="size-4" /></Button>} /><a href="/packages" className="inline-flex min-h-10 items-center rounded-full border border-slate-200 px-4 text-sm font-semibold text-pine hover:bg-slate-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-700">View itinerary</a></div>
             </div>
           </article>
         ))}
