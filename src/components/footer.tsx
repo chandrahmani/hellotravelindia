@@ -3,13 +3,16 @@ import { Mail, MapPin, Phone } from "lucide-react";
 import { business, primaryPhoneHref } from "@/data/business";
 import { TripPlannerDialog } from "@/components/trip-planner-dialog";
 import { Button } from "@/components/ui/button";
+import { BrandLogo } from "@/components/brand-logo";
 
 export function Footer() {
   return (
     <footer id="contact" className="bg-[#102f30] text-white">
       <div className="mx-auto grid max-w-7xl gap-12 px-5 py-14 sm:px-8 md:grid-cols-[1.25fr_1fr_1fr] md:py-20">
         <div>
-          <Link href="#home" className="font-serif text-2xl font-semibold">{business.name}</Link>
+          <Link href="#home" aria-label={`${business.name} home`} className="inline-flex rounded-xl bg-white p-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300">
+            <BrandLogo className="h-[76px] w-[208px] rounded-lg" />
+          </Link>
           <p className="mt-4 max-w-sm text-sm leading-7 text-white/70">Kashmir, at your pace. Thoughtful journeys and trusted private rides, hosted by people who call this valley home.</p>
           <TripPlannerDialog trigger={<Button variant="amber" className="mt-6">Plan your journey <span aria-hidden="true">↗</span></Button>} />
         </div>

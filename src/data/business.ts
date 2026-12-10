@@ -1,5 +1,6 @@
 export const business = {
   name: "Hello Travel India",
+  logo: "/brand/hello-travel-india.png",
   phones: ["+91 7006036459", "+91 9906755156"],
   email: "hellotravelsindia@gmail.com",
   address: "Nowgam, Near Railway Station, Srinagar, Jammu & Kashmir 190015",
