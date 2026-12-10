@@ -27,7 +27,7 @@ export function Footer() {
         <div>
           <h2 className="text-xs font-bold uppercase tracking-[0.2em] text-amber-300">Find your Kashmir</h2>
           <ul className="mt-5 grid grid-cols-2 gap-x-4 gap-y-3 text-sm text-white/80">
-            {business.destinations.map((destination) => <li key={destination}><Link href="#destinations" className="hover:text-white">{destination}</Link></li>)}
+            {business.destinations.map((destination) => <li key={destination}><Link href="#packages" className="hover:text-white">{destination}</Link></li>)}
           </ul>
         </div>
       </div>
