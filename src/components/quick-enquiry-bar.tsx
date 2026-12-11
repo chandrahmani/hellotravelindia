@@ -41,7 +41,7 @@ export function QuickEnquiryBar() {
           ))}
         </div>
       </div>
-      <div className={`mt-5 grid gap-3 ${mode === "Book a Cab" ? "md:grid-cols-2 xl:grid-cols-[1fr_1fr_1.2fr_1.2fr_1fr_auto]" : "md:grid-cols-[1.2fr_1fr_1fr_auto] md:items-end"}`}>
+      <div className={`mt-5 grid min-w-0 gap-3 ${mode === "Book a Cab" ? "sm:grid-cols-2 xl:grid-cols-3" : "md:grid-cols-[1.2fr_1fr_1fr_auto] md:items-end"}`}>
         {mode === "Book a Cab" ? <>
           <label className="grid gap-2 text-xs font-bold uppercase tracking-wide text-slate-500" htmlFor="quick-pickup"><span className="flex items-center gap-2"><MapPin className="size-4 text-pine" /> Pickup</span>
             <input id="quick-pickup" list="quick-locations" value={pickup} onChange={(event) => setPickup(event.target.value)} placeholder="Enter pickup location" className="min-h-12 rounded-xl border border-slate-200 bg-white px-3 text-sm font-semibold normal-case tracking-normal text-slate-800 placeholder:text-slate-400 focus-visible:border-pine" />
