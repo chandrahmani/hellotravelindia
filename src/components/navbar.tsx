@@ -10,6 +10,7 @@ import { BrandLogo } from "@/components/brand-logo";
 
 const links = [
   { href: "/packages", label: "Tour packages" },
+  { href: "/experiences", label: "Experiences" },
   { href: "/fleet", label: "Private cabs" },
   { href: "/contact", label: "Contact" },
 ];
