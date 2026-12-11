@@ -12,7 +12,9 @@ import { FadeIn } from "@/components/fade-in";
 import { business } from "@/data/business";
 
 export function generateMetadata(): Metadata {
-  return { title: "Private Kashmir Tours, Houseboats & Cabs", description: "Curated Kashmir tours, heritage houseboat stays, and reliable chauffeur-driven cabs crafted by locals in Srinagar.", openGraph: { title: "Hello Travel India | Experience Kashmir Beyond the Postcard", description: "Curated private journeys, houseboat stays, and trusted local cabs across Kashmir.", url: "/", images: [{ url: "/opengraph-image" }] } };
+  const title = "Kashmir Tour Packages, Cabs & Local Travel | Hello Travel India";
+  const description = "Plan a Kashmir holiday with locally arranged tours, private transport, and practical Srinagar travel support from Hello Travel India.";
+  return { title, description, alternates: { canonical: "/" }, openGraph: { title, description, url: "/", images: [{ url: "/opengraph-image" }] } };
 }
 
 const gallery = [

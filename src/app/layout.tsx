@@ -24,13 +24,14 @@ export const viewport: Viewport = { themeColor: "#FAF9F6", width: "device-width"
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   const schema = {
     "@context": "https://schema.org",
-    "@type": "TravelAgency",
+    "@type": ["TravelAgency", "LocalBusiness"],
+    "@id": `${business.siteUrl}/#travel-agency`,
     name: business.name,
     telephone: [...business.phones],
     email: business.email,
     address: {
       "@type": "PostalAddress",
-      streetAddress: business.address,
+      streetAddress: "Nowgam near railway station",
       addressLocality: "Srinagar",
       addressRegion: "Jammu & Kashmir",
       postalCode: "190015",
