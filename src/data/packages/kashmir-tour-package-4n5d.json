@@ -1,0 +1,81 @@
+{
+  "slug": "kashmir-tour-package-4n5d",
+  "title": "Kashmir Valley Highlights",
+  "eyebrow": "Kashmir Tour Package · Srinagar · Sonamarg · Pahalgam · Gulmarg",
+  "duration": "4 Nights / 5 Days",
+  "travelDate": "Dates on request",
+  "groupSize": "Minimum 10 adults",
+  "hotel": "3-Star – Hotel Royal Arabia",
+  "transport": "Tempo Traveller for 5 days",
+  "vehicleNote": "Package details also specify Innova Crysta.",
+  "guide": "Local sightseeing across Srinagar, Sonamarg, Pahalgam and Gulmarg",
+  "price": 13500,
+  "currency": "INR",
+  "priceUnit": "per person",
+  "priceNote": "Based on a minimum of 10 adults.",
+  "heroImage": "/experiences/dal-lake-shikara-ride.png",
+  "gallery": [
+    { "src": "/experiences/dal-lake-shikara-ride.png", "alt": "Shikara ride on Dal Lake in Srinagar" },
+    { "src": "/experiences/dal-lake-shikara-snowy-himalayas.png", "alt": "Dal Lake and the snowy Himalayas" },
+    { "src": "/fleet/innova-crysta-mountain-road.png", "alt": "Road journey through the Kashmir mountains" }
+  ],
+  "highlights": ["Complimentary Dal Lake Shikara", "Four classic Kashmir destinations", "Breakfast and dinner included"],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Arrival in Srinagar – Local Sightseeing",
+      "location": "Srinagar",
+      "meals": ["Dinner"],
+      "activities": ["Arrival at Srinagar Airport", "Meet and greet by our representative", "Transfer to Hotel Royal Arabia", "Enjoy local sightseeing covering Mughal Gardens, Nishat Garden, Shalimar Garden, Chashma Shahi and Dal Lake", "Enjoy a complimentary Shikara / Boat Ride on Dal Lake", "Dinner and overnight stay at Hotel Royal Arabia"]
+    },
+    {
+      "day": 2,
+      "title": "Srinagar – Sonamarg Excursion – Srinagar",
+      "location": "Sonamarg",
+      "meals": ["Breakfast", "Dinner"],
+      "activities": ["After breakfast, proceed for a full-day excursion to Sonamarg, also known as the Meadow of Gold", "Enjoy the beautiful scenic views of the mountains and valleys", "Explore the beautiful surroundings and spend quality time in nature", "Return to Srinagar in the evening", "Dinner and overnight stay at Hotel Royal Arabia"]
+    },
+    {
+      "day": 3,
+      "title": "Srinagar – Pahalgam Excursion – Srinagar",
+      "location": "Pahalgam",
+      "meals": ["Breakfast", "Dinner"],
+      "activities": ["After breakfast, proceed towards Pahalgam, the Valley of Shepherds", "Enjoy the scenic beauty of the Lidder River and surrounding mountains", "Explore the beautiful town of Pahalgam", "Return to Srinagar in the evening", "Dinner and overnight stay at Hotel Royal Arabia"]
+    },
+    {
+      "day": 4,
+      "title": "Srinagar – Gulmarg Excursion – Srinagar",
+      "location": "Gulmarg",
+      "meals": ["Breakfast", "Dinner"],
+      "activities": ["After breakfast, proceed towards Gulmarg, the Meadow of Flowers", "Enjoy the breathtaking views of snow-covered mountains and beautiful landscapes", "Explore Gulmarg and enjoy its natural beauty", "Return to Srinagar in the evening", "Dinner and overnight stay at Hotel Royal Arabia"]
+    },
+    {
+      "day": 5,
+      "title": "Srinagar – Airport Drop",
+      "location": "Srinagar",
+      "meals": ["Breakfast"],
+      "activities": ["After breakfast, check out from the hotel", "Transfer to Srinagar Airport for your onward journey with beautiful memories of Kashmir"]
+    }
+  ],
+  "inclusions": [
+    "Accommodation in a 3-Star Hotel – Hotel Royal Arabia for 4 Nights",
+    "Daily Breakfast and Dinner at the hotel",
+    "Tempo Traveller for 5 days as per the itinerary",
+    "One Complimentary Shikara / Boat Ride on Dal Lake",
+    "Gulmarg Gondola Cable Car tickets (Phase 1 and Phase 2)",
+    "All applicable vehicle toll and tax",
+    "Parking charges",
+    "Driver allowances and applicable vehicle expenses"
+  ],
+  "exclusions": [
+    "Gulmarg Snow Vehicle / Union Vehicle charges",
+    "Aru Valley, Betaab Valley and Chandanwari sightseeing vehicle charges in Pahalgam",
+    "Gulmarg Gondola Cable Car tickets (Phase 1 and Phase 2)",
+    "Entry tickets to Mughal Gardens and other sightseeing places",
+    "Pony rides, adventure activities and other personal expenses",
+    "Lunch, snacks and any meals not mentioned under inclusions",
+    "Anything not specifically mentioned in the package inclusions"
+  ],
+  "dataNote": "Gulmarg Gondola Cable Car tickets are listed in both inclusions and exclusions in the provided package details. Please confirm whether tickets are included before booking.",
+  "closing": "Explore Kashmir with comfort, care and unforgettable experiences."
+}
