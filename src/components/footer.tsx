@@ -30,7 +30,7 @@ export function Footer() {
           <ul className="mt-5 grid grid-cols-2 gap-x-4 gap-y-3 text-sm text-white/80">
             {business.destinations.map((destination) => <li key={destination}><Link href="/packages" className="hover:text-white">{destination}</Link></li>)}
           </ul>
-          <div className="mt-6 flex gap-4 text-xs text-white/60"><Link href="/privacy-policy" className="hover:text-white">Privacy</Link><Link href="/terms" className="hover:text-white">Terms</Link><Link href="/about" className="hover:text-white">About us</Link></div>
+          <div className="mt-6 flex flex-wrap gap-4 text-xs text-white/60"><Link href="/privacy-policy" className="hover:text-white">Privacy</Link><Link href="/terms" className="hover:text-white">Terms</Link><Link href="/about" className="hover:text-white">About us</Link><Link href="/sitemap" className="hover:text-white">Sitemap</Link></div>
         </div>
       </div>
       <div className="border-t border-white/10 px-5 pb-20 pt-5 text-center text-xs text-white/75 md:pb-5">© {new Date().getFullYear()} {business.name}. Made with care in Kashmir. <span aria-hidden="true">·</span> Powered by <a href="https://webtechpie.com/" target="_blank" rel="noopener noreferrer" className="hover:text-white">Webtechpie</a>.</div>

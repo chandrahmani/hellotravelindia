@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { business } from "@/data/business";
+import { GoogleAnalytics } from "@/components/google-analytics";
 import "@fontsource-variable/playfair-display";
 import "@fontsource-variable/plus-jakarta-sans";
 import "./globals.css";
@@ -45,6 +46,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="en">
       <body>
         {children}
+        <GoogleAnalytics />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
       </body>
     </html>
