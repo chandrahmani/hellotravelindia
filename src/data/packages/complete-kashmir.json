@@ -1,0 +1,67 @@
+{
+  "slug": "complete-kashmir",
+  "title": "Corporate Group Tour Kashmir",
+  "eyebrow": "3 Nights / 4 Days",
+  "duration": "3 Nights / 4 Days",
+  "travelDate": "20th January onwards",
+  "groupSize": "20 Pax + 1 Tour Manager (FOC)",
+  "hotel": "4-Star – Grand Kaiser Hotel",
+  "transport": "2 AC Tempo Travellers",
+  "guide": "Dedicated Local Tour Guide Included",
+  "price": 16300,
+  "currency": "INR",
+  "priceUnit": "per person",
+  "priceNote": "Cost calculated for a group of 20 paying guests. 1 Tour Manager complimentary (FOC).",
+  "heroImage": "/experiences/dal-lake-shikara-snowy-himalayas.png",
+  "gallery": [
+    { "src": "/experiences/dal-lake-shikara-snowy-himalayas.png", "alt": "Shikara on Dal Lake with snowy Himalayan mountains" },
+    { "src": "/experiences/dal-lake-shikara-ride.png", "alt": "Traditional shikara ride on Dal Lake" },
+    { "src": "/fleet/innova-crysta-snow.png", "alt": "Winter journey through Kashmir" }
+  ],
+  "highlights": ["Gulmarg Gondola · both phases", "Dal Lake Shikara ride", "Srinagar · Gulmarg · Sonamarg"],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Arrival in Srinagar – Local Sightseeing",
+      "location": "Srinagar",
+      "meals": ["Lunch", "Dinner"],
+      "activities": ["Arrival at Srinagar Airport", "Meet and greet by our representative", "Transfer to the hotel", "Visit Srinagar's major attractions, including Mughal Gardens", "Entry tickets to the gardens included", "Enjoy a traditional Shikara Ride on Dal Lake", "Lunch and Dinner at the hotel", "Overnight stay in Srinagar"]
+    },
+    {
+      "day": 2,
+      "title": "Srinagar – Gulmarg Excursion",
+      "location": "Gulmarg",
+      "meals": ["Breakfast", "Lunch", "Dinner"],
+      "activities": ["Breakfast at the hotel", "Full-day excursion to Gulmarg, the famous Meadow of Flowers", "Enjoy the scenic beauty and snow-covered mountain views", "Gondola Cable Car Ride – Both Phase 1 & Phase 2 included", "Lunch and Dinner", "Return to Srinagar", "Overnight stay at the hotel"]
+    },
+    {
+      "day": 3,
+      "title": "Srinagar – Sonamarg Excursion",
+      "location": "Sonamarg",
+      "meals": ["Breakfast", "Lunch", "Dinner"],
+      "activities": ["Breakfast at the hotel", "Full-day excursion to Sonamarg, the beautiful Meadow of Gold", "Explore the major attractions of Sonamarg with applicable entry tickets included", "Enjoy the breathtaking mountain scenery and natural landscapes", "Lunch and Dinner", "Return to Srinagar", "Overnight stay at the hotel"],
+      "note": "Optional activities in Sonamarg, such as horse riding, snow biking and other adventure activities, are not included. These can be arranged directly on the spot at additional charges."
+    },
+    {
+      "day": 4,
+      "title": "Departure from Srinagar",
+      "location": "Srinagar",
+      "meals": ["Breakfast", "Lunch"],
+      "activities": ["Breakfast at the hotel", "Check-out from the hotel", "Lunch", "Transfer to Srinagar Airport for your onward journey", "Tour concludes with wonderful memories of Kashmir"]
+    }
+  ],
+  "inclusions": [
+    "Accommodation in a 4-Star Hotel – Grand Kaiser",
+    "All meals included (Breakfast, Lunch & Dinner)",
+    "2 AC Tempo Travellers for the entire tour",
+    "Dedicated Local Tour Guide",
+    "Srinagar Mughal Gardens entry tickets",
+    "Shikara Ride on Dal Lake",
+    "Gulmarg Gondola Cable Car Tickets – Both Phases",
+    "Sonamarg major attractions entry tickets",
+    "Two 500 ml mineral water bottles per person, per day",
+    "Daily en-route snack packets during sightseeing",
+    "All applicable transportation and sightseeing as per the itinerary"
+  ],
+  "closing": "Explore Kashmir with comfort, care and unforgettable experiences."
+}
