@@ -10,7 +10,9 @@ import { BrandLogo } from "@/components/brand-logo";
 
 const links = [
   { href: "/packages", label: "Tour packages" },
+  { href: "/experiences", label: "Experiences" },
   { href: "/fleet", label: "Private cabs" },
+  { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
 ];
 
@@ -29,11 +31,11 @@ export function Navbar() {
           <TripPlannerDialog trigger={<Button size="sm" className="max-[359px]:px-2 max-[359px]:text-xs">Plan My Trip</Button>} />
           <Dialog>
             <DialogTrigger asChild><Button variant="secondary" size="icon" className="max-[359px]:size-10 max-[359px]:min-h-10" aria-label="Open navigation menu"><Menu aria-hidden="true" className="size-5" /></Button></DialogTrigger>
-            <DialogContent className="left-auto right-0 top-0 h-dvh max-h-dvh w-[min(88vw,24rem)] max-w-none translate-x-0 translate-y-0 rounded-none rounded-l-3xl p-7 pt-16">
+            <DialogContent className="left-auto right-0 top-0 flex h-dvh max-h-dvh w-[min(88vw,24rem)] max-w-none translate-x-0 translate-y-0 flex-col items-stretch gap-0 overflow-y-auto rounded-none rounded-l-3xl p-6 pt-16 sm:p-7 sm:pt-16">
               <DialogTitle className="font-serif text-2xl text-pine">Explore Kashmir</DialogTitle>
-              <DialogDescription>Find a place, a ride, or a local to help plan.</DialogDescription>
-              <div className="mt-4 grid gap-2">
-                {links.map((link) => <DialogClose key={link.href} asChild><Link href={link.href} className="rounded-xl px-4 py-3 font-semibold text-slate-800 hover:bg-slate-100">{link.label}</Link></DialogClose>)}
+              <DialogDescription className="mt-3 text-sm leading-6 text-slate-600">Find a place, a ride, or a local to help plan.</DialogDescription>
+              <div className="mt-7 grid gap-1" aria-label="Explore links">
+                {links.map((link) => <DialogClose key={link.href} asChild><Link href={link.href} className="rounded-xl px-4 py-3 font-semibold text-slate-800 transition-colors hover:bg-slate-100">{link.label}</Link></DialogClose>)}
               </div>
             </DialogContent>
           </Dialog>

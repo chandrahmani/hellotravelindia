@@ -1,0 +1,95 @@
+{
+  "slug": "kashmir-valley-houseboat-5n6d",
+  "title": "Kashmir Valley & Dal Lake Houseboat",
+  "eyebrow": "Kashmir Tour Package · Srinagar · Sonamarg · Pahalgam · Gulmarg",
+  "duration": "5 Nights / 6 Days",
+  "travelDate": "Dates on request",
+  "groupSize": "2 Adults + 1 Child (12 years)",
+  "hotel": "Royal Arabia · Mama Palace · Dal Lake Houseboat",
+  "transport": "Sightseeing and transfers as per itinerary",
+  "guide": "Airport pickup, drop-off and sightseeing transfers included",
+  "price": 23650,
+  "totalPrice": 57950,
+  "currency": "INR",
+  "priceUnit": "per adult",
+  "priceNote": "Package cost is based on the stated occupancy and accommodation arrangements. Total for 2 adults and one 12-year-old child with extra bed: ₹57,950.",
+  "pricingBreakdown": [
+    { "label": "2 Adults", "value": "₹23,650 per person" },
+    { "label": "12-year-old child with extra bed", "value": "₹10,650" },
+    { "label": "4-year-old child", "value": "Complimentary without an extra bed" }
+  ],
+  "accommodations": [
+    "3 Nights: Hotel Royal Arabia, Srinagar (3-Star Category)",
+    "1 Night: Mama Palace, Gulmarg",
+    "1 Night: Houseboat, Dal Lake, Srinagar"
+  ],
+  "heroImage": "/experiences/dal-lake-shikara-snowy-himalayas.png",
+  "gallery": [
+    { "src": "/experiences/dal-lake-shikara-snowy-himalayas.png", "alt": "Houseboat and shikara on Dal Lake beneath snowy Himalayan mountains" },
+    { "src": "/experiences/dal-lake-shikara-ride.png", "alt": "Traditional shikara ride on Dal Lake" },
+    { "src": "/fleet/innova-crysta-mountain-road.png", "alt": "Mountain road through the Kashmir valley" }
+  ],
+  "highlights": ["One-hour Dal Lake Shikara ride", "One night in a Gulmarg hotel", "One night on a Dal Lake houseboat"],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Arrival in Srinagar – Local Sightseeing",
+      "location": "Srinagar",
+      "meals": ["Dinner"],
+      "activities": ["Arrival at Srinagar Airport", "Meet and greet by our representative and transfer to the hotel", "After check-in, proceed for Srinagar local sightseeing", "Visit Dal Lake, Mughal Gardens, Nishat Bagh, Shalimar Bagh and Chashma Shahi", "Visit Pari Mahal, subject to time", "Overnight stay at Hotel Royal Arabia, Srinagar"]
+    },
+    {
+      "day": 2,
+      "title": "Srinagar – Sonamarg Excursion – Srinagar",
+      "location": "Sonamarg",
+      "meals": ["Breakfast", "Dinner"],
+      "activities": ["After breakfast, proceed for a full-day excursion to Sonamarg, popularly known as the Meadow of Gold", "Enjoy the beautiful mountain scenery, rivers and breathtaking landscapes", "Explore the surroundings and return to Srinagar in the evening", "Overnight stay at Hotel Royal Arabia, Srinagar"]
+    },
+    {
+      "day": 3,
+      "title": "Srinagar – Pahalgam Excursion – Srinagar",
+      "location": "Pahalgam",
+      "meals": ["Breakfast", "Dinner"],
+      "activities": ["After breakfast, proceed towards Pahalgam, the Valley of Shepherds", "Enjoy the scenic journey and views of the Lidder River and surrounding mountains", "Explore Pahalgam town and its surroundings", "Overnight stay at Hotel Royal Arabia, Srinagar"]
+    },
+    {
+      "day": 4,
+      "title": "Srinagar – Gulmarg",
+      "location": "Gulmarg",
+      "meals": ["Breakfast", "Dinner"],
+      "activities": ["After breakfast, check out from the hotel and proceed towards Gulmarg, the Meadow of Flowers", "Enjoy the scenic drive and explore the surroundings of Gulmarg", "Guests can enjoy optional activities and the famous Gondola Cable Car at an additional cost", "Overnight stay at Mama Palace, Gulmarg"]
+    },
+    {
+      "day": 5,
+      "title": "Gulmarg – Srinagar – Houseboat Stay",
+      "location": "Dal Lake, Srinagar",
+      "meals": ["Breakfast", "Dinner"],
+      "activities": ["After breakfast, check out from the hotel and drive back to Srinagar", "Enjoy a relaxing one-hour Shikara ride on Dal Lake", "Check in to the houseboat and enjoy the unique experience of staying on Dal Lake", "Overnight stay in a houseboat on Dal Lake, Srinagar"]
+    },
+    {
+      "day": 6,
+      "title": "Departure from Srinagar",
+      "location": "Srinagar",
+      "meals": ["Breakfast"],
+      "activities": ["After breakfast, check out from the houseboat", "Transfer to Srinagar Airport for your onward journey with beautiful memories of Kashmir"]
+    }
+  ],
+  "inclusions": [
+    "Accommodation for 5 Nights as mentioned above",
+    "Daily Breakfast and Dinner at all hotels and houseboat",
+    "Airport pickup and drop-off",
+    "Transportation for all sightseeing and transfers as per the itinerary",
+    "One-hour Shikara ride on Dal Lake",
+    "All applicable hotel taxes as per the quoted package"
+  ],
+  "exclusions": [
+    "Gulmarg snow-chain vehicle / local union vehicle charges",
+    "Aru Valley, Betaab Valley and Chandanwari sightseeing in Pahalgam",
+    "Gondola Cable Car tickets (Phase 1 and Phase 2)",
+    "Pony rides, horse rides and other adventure activities",
+    "Lunch, personal expenses and additional meals",
+    "Any sightseeing or activity not specifically mentioned in the inclusions",
+    "Additional expenses due to weather conditions, road closures or unforeseen circumstances"
+  ],
+  "closing": "Explore Kashmir with comfort, care and unforgettable experiences."
+}

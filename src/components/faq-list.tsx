@@ -1,0 +1,3 @@
+export function FaqList({ items }: { items: { question: string; answer: string }[] }) {
+  return <section className="mx-auto max-w-5xl px-5 py-16 sm:px-8" aria-labelledby="faq-title"><p className="text-xs font-bold uppercase tracking-[0.2em] text-amber-700">Good to know</p><h2 id="faq-title" className="mt-2 font-serif text-4xl text-pine">Frequently asked questions</h2><div className="mt-7 divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-white px-6">{items.map(({ question, answer }) => <details key={question} className="py-5"><summary className="cursor-pointer font-semibold text-pine">{question}</summary><p className="mt-3 max-w-3xl text-sm leading-6 text-slate-600">{answer}</p></details>)}</div></section>;
+}
